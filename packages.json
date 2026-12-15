@@ -3369,16 +3369,20 @@
   "creator_user_id": null,
   "extras": [
    {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": null
+    "value": "activity"
    },
    {
     "key": "iati_version",
-    "value": null
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -50777,6 +50781,80 @@
   ],
   "state": "active",
   "title": "allwecan-ug",
+  "type": "dataset"
+ },
+ "alner-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "a9f6d664-2f71-4367-9464-e61120ac107e",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "alner-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-11-24T03:58:00+00:00",
+   "description": "",
+   "id": "6e5ea402-6afb-43a7-a794-4c67dbd5742b",
+   "image_url": null,
+   "is_organization": true,
+   "name": "alner",
+   "state": "active",
+   "title": "PT Solusi Sirkular Indonesia (Alner)",
+   "type": "organization"
+  },
+  "owner_org": "6e5ea402-6afb-43a7-a794-4c67dbd5742b",
+  "private": false,
+  "publisher_country": "ID",
+  "publisher_iati_id": "ID-DJP-958368623016000",
+  "publisher_organization_type": "72",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/alner-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "alner-activity-publisher",
   "type": "dataset"
  },
  "alner-organisation-publisher": {
@@ -116356,7 +116434,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1829
+    "value": 1838
    },
    {
     "key": "country",
@@ -128590,7 +128668,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3394
+    "value": 3406
    },
    {
     "key": "country",
@@ -262869,6 +262947,158 @@
   "title": "ecoaction_ua-activity-publisher",
   "type": "dataset"
  },
+ "ecopeace-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 2
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "a21b5e66-5650-4a0d-ae77-1e182a975ae7",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ecopeace-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-07-15T08:44:00+00:00",
+   "description": "",
+   "id": "e404c45a-83fa-d5da-3541-6a574808ecd6",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ecopeace",
+   "state": "active",
+   "title": "EcoPeace Middle East",
+   "type": "organization"
+  },
+  "owner_org": "e404c45a-83fa-d5da-3541-6a574808ecd6",
+  "private": false,
+  "publisher_country": null,
+  "publisher_iati_id": "JO-CCD-200164887",
+  "publisher_organization_type": "23",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/ecopeace-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ecopeace-activity-publisher",
+  "type": "dataset"
+ },
+ "ecopeace-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "33f6e132-d014-47ea-b3a4-90ebf686ade2",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ecopeace-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-07-15T08:44:00+00:00",
+   "description": "",
+   "id": "e404c45a-83fa-d5da-3541-6a574808ecd6",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ecopeace",
+   "state": "active",
+   "title": "EcoPeace Middle East",
+   "type": "organization"
+  },
+  "owner_org": "e404c45a-83fa-d5da-3541-6a574808ecd6",
+  "private": false,
+  "publisher_country": null,
+  "publisher_iati_id": "JO-CCD-200164887",
+  "publisher_organization_type": "23",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/ecopeace-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ecopeace-organisation-publisher",
+  "type": "dataset"
+ },
  "ecorysnl-203031306": {
   "author": null,
   "author_email": null,
@@ -317988,7 +318218,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1244
+    "value": 1250
    },
    {
     "key": "country",
@@ -318066,7 +318296,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1257
+    "value": 1260
    },
    {
     "key": "country",
@@ -318144,7 +318374,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1752
+    "value": 1710
    },
    {
     "key": "country",
@@ -318222,7 +318452,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 548
+    "value": 540
    },
    {
     "key": "country",
@@ -318378,7 +318608,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3024
+    "value": 3029
    },
    {
     "key": "country",
@@ -496491,7 +496721,7 @@
   "title": "mgcubed-org",
   "type": "dataset"
  },
- "mhclg-activities": {
+ "mhclg-activity-publisher": {
   "author": null,
   "author_email": null,
   "creator_user_id": null,
@@ -496530,7 +496760,7 @@
   "license_title": "",
   "maintainer": null,
   "maintainer_email": null,
-  "name": "mhclg-activities",
+  "name": "mhclg-activity-publisher",
   "num_resources": 1,
   "organization": {
    "approval_status": "approved",
@@ -496566,7 +496796,7 @@
    }
   ],
   "state": "active",
-  "title": "mhclg-activities",
+  "title": "mhclg-activity-publisher",
   "type": "dataset"
  },
  "mhclg-organisation": {
@@ -497857,6 +498087,80 @@
   ],
   "state": "active",
   "title": "mightyearthfinancialstatement2024",
+  "type": "dataset"
+ },
+ "migrasia-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "5671ea6d-875f-4d32-ae31-3e736988d349",
+  "license_id": "other-pd",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "migrasia-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-10T06:58:00+00:00",
+   "description": "",
+   "id": "cbb83b43-7aa8-46a9-bf34-1fbfc88c6548",
+   "image_url": null,
+   "is_organization": true,
+   "name": "migrasia",
+   "state": "active",
+   "title": "The Migrasia Center for Global Assistance",
+   "type": "organization"
+  },
+  "owner_org": "cbb83b43-7aa8-46a9-bf34-1fbfc88c6548",
+  "private": false,
+  "publisher_country": "PH",
+  "publisher_iati_id": "PH-SEC-2025030194213-03",
+  "publisher_organization_type": "22",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/migrasia-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "migrasia-organisation-publisher",
   "type": "dataset"
  },
  "millenniumchallenge-admin": {
@@ -532998,7 +533302,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 492
+    "value": 493
    },
    {
     "key": "country",
@@ -587901,6 +588205,84 @@
   "title": "samdhana_institute-organisation",
   "type": "dataset"
  },
+ "samrc-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "9cf36df7-91d7-4eb5-beca-b0ea3a54e74f",
+  "license_id": "odc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "samrc-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "56678fc8-47ef-417f-a2d7-86de1b984cde",
+   "image_url": null,
+   "is_organization": true,
+   "name": "samrc",
+   "state": "active",
+   "title": "South African Medical Research Council",
+   "type": "organization"
+  },
+  "owner_org": "56678fc8-47ef-417f-a2d7-86de1b984cde",
+  "private": false,
+  "publisher_country": "ZA",
+  "publisher_iati_id": "XI-GRID-grid.415021.3",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/samrc-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "samrc-activity-publisher",
+  "type": "dataset"
+ },
  "samrc-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -640845,6 +641227,84 @@
   "title": "taf-998",
   "type": "dataset"
  },
+ "taf-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "03fb568d-4c80-4b30-85a9-d07d2c067090",
+  "license_id": "cc-by-sa",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "taf-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:42:00+00:00",
+   "description": "",
+   "id": "974f4559-3cad-4dcf-a6b2-1b0f580f905f",
+   "image_url": null,
+   "is_organization": true,
+   "name": "taf",
+   "state": "active",
+   "title": "The Asia Foundation",
+   "type": "organization"
+  },
+  "owner_org": "974f4559-3cad-4dcf-a6b2-1b0f580f905f",
+  "private": false,
+  "publisher_country": "US",
+  "publisher_iati_id": "US-EIN-941191246",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/taf-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "taf-activity-publisher",
+  "type": "dataset"
+ },
  "taf-af": {
   "author": null,
   "author_email": null,
@@ -643671,7 +644131,7 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://raw.githubusercontent.com/ProjectBackOfficeTdH/TdH-IATI-Publication/refs/heads/main/NL-KVK-41149287-20260906V2-12-2026.xml",
+    "url": "https://raw.githubusercontent.com/ProjectBackOfficeTdH/TdH-IATI-Publication/refs/heads/main/NL-KVK-41149287-14-12-2026-V3.xml",
     "url_type": null
    }
   ],
@@ -683640,7 +684100,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 5
+    "value": 6
    },
    {
     "key": "country",
@@ -747128,7 +747588,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2
+    "value": 3
    },
    {
     "key": "country",
@@ -758750,7 +759210,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 4
+    "value": 5
    },
    {
     "key": "country",
@@ -758906,7 +759366,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 4
+    "value": 5
    },
    {
     "key": "country",
@@ -758984,7 +759444,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 4
+    "value": 5
    },
    {
     "key": "country",
@@ -780745,6 +781205,84 @@
   ],
   "state": "active",
   "title": "transparently_lebanese-activities",
+  "type": "dataset"
+ },
+ "transportforcairo-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "d9cf8e33-bc4c-4f09-98bb-5d8face1edb0",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "transportforcairo-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-11-26T13:24:00+00:00",
+   "description": "",
+   "id": "f7151224-a50c-4d2b-9bf0-0ec10b2f9537",
+   "image_url": null,
+   "is_organization": true,
+   "name": "transportforcairo",
+   "state": "active",
+   "title": "Transport for Cairo L.L.C.",
+   "type": "organization"
+  },
+  "owner_org": "f7151224-a50c-4d2b-9bf0-0ec10b2f9537",
+  "private": false,
+  "publisher_country": "EG",
+  "publisher_iati_id": "EG-CR-93167",
+  "publisher_organization_type": "70",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/transportforcairo-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "transportforcairo-activity-publisher",
   "type": "dataset"
  },
  "transportforcairo-organisation-publisher": {
@@ -1065713,6 +1066251,80 @@
   ],
   "state": "active",
   "title": "yi-lab-organisation-publisher",
+  "type": "dataset"
+ },
+ "yipl-activity": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "8e900a04-2166-4d4f-a492-b81544f464ad",
+  "license_id": "other-open",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "yipl-activity",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:42:00+00:00",
+   "description": "",
+   "id": "22d98b98-289e-43d4-9866-b9aecb614839",
+   "image_url": null,
+   "is_organization": true,
+   "name": "yipl",
+   "state": "active",
+   "title": "Young Innovations Pvt. Ltd",
+   "type": "organization"
+  },
+  "owner_org": "22d98b98-289e-43d4-9866-b9aecb614839",
+  "private": false,
+  "publisher_country": "NP",
+  "publisher_iati_id": "NP-CRO-45995/063/064",
+  "publisher_organization_type": "70",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/yipl-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "yipl-activity",
   "type": "dataset"
  },
  "yipl-organisation": {
